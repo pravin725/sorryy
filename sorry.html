@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Print Sorry 100 Times</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .repeat {
+            counter-reset: sorry-counter;
+        }
+
+        .repeat p {
+            counter-increment: sorry-counter;
+        }
+
+        /* Display "sorry" before each p */
+        .repeat p::before {
+            content: "sorry";
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="repeat">
+    <!-- 100 empty <p> tags -->
+    <!-- You can generate these quickly or copy/paste -->
+    <!-- Each <p> creates one "sorry" -->
+    
+    <!-- 100 times -->
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+    <p></p><p></p><p></p><p></p><p></p>
+</div>
+
+</body>
+</html>
